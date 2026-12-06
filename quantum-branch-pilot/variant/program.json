@@ -1,0 +1,9 @@
+{
+  "qubits": ["x", "meter", "spare"],
+  "measurement_qubit": "meter",
+  "rotation_qubit": "x",
+  "outcomes": {
+    "0": {"pi_over_four_units": -1, "offset_radians": "-1/50"},
+    "1": {"pi_over_four_units": 2, "offset_radians": "0"}
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "measurement_ready": 3,
+  "entry_layout": {"x": "A", "meter": "B", "spare": "C"},
+  "service": {"cycle": 6, "quantity": 2, "capacity": 1},
+  "primitives": {
+    "S": {"duration": 2, "tokens": 0},
+    "Tdg": {"duration": 2, "tokens": 1}
+  }
+}

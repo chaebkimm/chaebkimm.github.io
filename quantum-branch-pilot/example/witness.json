@@ -1,0 +1,9 @@
+{
+  "width_bound": 2,
+  "branch_error_bound": "1/200",
+  "join_cycle": 4,
+  "arms": {
+    "0": {"gate": "I", "target": "d", "start": 1, "padding": 2, "layout": {"d": "p0", "a": "p1"}},
+    "1": {"gate": "T", "target": "d", "start": 2, "padding": 1, "layout": {"d": "p0", "a": "p1"}}
+  }
+}

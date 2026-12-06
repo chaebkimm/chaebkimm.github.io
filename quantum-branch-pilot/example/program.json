@@ -1,0 +1,9 @@
+{
+  "qubits": ["d", "a"],
+  "measurement_qubit": "a",
+  "rotation_qubit": "d",
+  "outcomes": {
+    "0": {"pi_over_four_units": 0, "offset_radians": "0"},
+    "1": {"pi_over_four_units": 1, "offset_radians": "1/100"}
+  }
+}

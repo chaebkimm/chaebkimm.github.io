@@ -1,0 +1,9 @@
+{
+  "measurement_ready": 1,
+  "entry_layout": {"d": "p0", "a": "p1"},
+  "service": {"cycle": 2, "quantity": 1, "capacity": 1},
+  "primitives": {
+    "I": {"duration": 1, "tokens": 0},
+    "T": {"duration": 1, "tokens": 1}
+  }
+}

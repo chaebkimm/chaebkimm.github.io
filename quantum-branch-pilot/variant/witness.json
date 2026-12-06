@@ -1,0 +1,9 @@
+{
+  "width_bound": 3,
+  "branch_error_bound": "1/100",
+  "join_cycle": 11,
+  "arms": {
+    "0": {"gate": "Tdg", "target": "x", "start": 6, "padding": 3, "layout": {"x":"A","meter":"B","spare":"C"}},
+    "1": {"gate": "S", "target": "x", "start": 3, "padding": 6, "layout": {"x":"A","meter":"B","spare":"C"}}
+  }
+}

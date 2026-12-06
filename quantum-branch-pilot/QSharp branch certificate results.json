@@ -1,0 +1,38 @@
+[
+  {
+    "case": "reference",
+    "result": "ACCEPT"
+  },
+  {
+    "case": "swapped guards",
+    "result": "FEEDFORWARD_MISMATCH"
+  },
+  {
+    "case": "consume before commit",
+    "result": "FACTORY_BUFFER_UNDERFLOW"
+  },
+  {
+    "case": "understated logical width",
+    "result": "ALLOCATION_BOUND"
+  },
+  {
+    "case": "understated synthesis tolerance",
+    "result": "ACCURACY_BOUND"
+  },
+  {
+    "case": "omit idle padding",
+    "result": "JOIN_INVARIANT_VIOLATION"
+  },
+  {
+    "case": "supply at cycle 2",
+    "result": "ON_TIME",
+    "join_cycle": 4,
+    "original_deadline_met": true
+  },
+  {
+    "case": "supply at cycle 5",
+    "result": "WAIT_AND_RESUME",
+    "join_cycle": 7,
+    "original_deadline_met": false
+  }
+]
